@@ -2,6 +2,27 @@
   "eipId": 8141,
   "commits": [
     {
+      "sha": "d44d2fd4d748a6b5620529e377349d865e9fc7f0",
+      "date": "2026-12-07T18:00:13Z",
+      "message": "Update EIP-8141: reserve nonce_keys in the payload (#12852)",
+      "author": "soispoke",
+      "prNumber": 12852
+    },
+    {
+      "sha": "6eb8de50116f976c10c943acf149802e95592834",
+      "date": "2026-12-07T17:52:37Z",
+      "message": "Update EIP-8141: Remove PROOF_COMMIT_FLAG (#12848)",
+      "author": "soispoke",
+      "prNumber": 12848
+    },
+    {
+      "sha": "7188434ff8a816c192663fb8b150ae344ad52fa3",
+      "date": "2026-12-05T14:18:42Z",
+      "message": "Update EIP-7906: Add `PROOF` frame mode (#12714)",
+      "author": "lightclient",
+      "prNumber": 12714
+    },
+    {
       "sha": "dc5d5fa688b7fe87b95a907fcc128b4fde2f4d2f",
       "date": "2026-11-01T11:20:25Z",
       "message": "Update EIP-8141: Transaction nonce check boundary",
