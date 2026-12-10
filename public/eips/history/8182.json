@@ -2,6 +2,13 @@
   "eipId": 8182,
   "commits": [
     {
+      "sha": "da5347cd8fa69c1f1f526258d47836128ec24b5c",
+      "date": "2026-12-10T19:03:38Z",
+      "message": "Update EIP-8182: Move to Draft",
+      "author": "RogerPodacter",
+      "prNumber": null
+    },
+    {
       "sha": "59454e9b9f577c8b9ed1246714f44990711e5751",
       "date": "2026-07-01T14:57:24Z",
       "message": "Update EIP-8182: Move to Review",

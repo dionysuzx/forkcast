@@ -2,6 +2,42 @@
   "eipId": 8141,
   "commits": [
     {
+      "sha": "4ac9c0fd0002975c199cfdecc49f9c025d036bd6",
+      "date": "2026-12-10T18:07:20Z",
+      "message": "Update EIP-8141: price all frame bytes and blob hashes at the floor",
+      "author": "nerolation",
+      "prNumber": null
+    },
+    {
+      "sha": "3e077bf4a72708a04cf0afeb98eabf66eeabe190",
+      "date": "2026-12-10T17:18:36Z",
+      "message": "Update EIP-7851: set-delegate in the default code",
+      "author": "nerolation",
+      "prNumber": null
+    },
+    {
+      "sha": "8f98797088b5383c6ed99727c44322bf453a813d",
+      "date": "2026-12-09T10:29:50Z",
+      "message": "Update EIP-8141: revert #12867 pending review",
+      "author": "soispoke",
+      "prNumber": null
+    },
+    {
+      "sha": "a36836f95d4807f93a470fe46c58a8a0efbfb0be",
+      "date": "2026-12-09T10:05:21Z",
+      "message": "Update EIP-8141: verifier-defined claims, claim/witness split",
+      "author": "soispoke",
+      "prNumber": null
+    },
+    {
+      "sha": "1f9cc15999082b64570502da504f914532d673de",
+      "date": "2026-12-09T04:48:07Z",
+      "message": "Update EIP-8141: specify leanSPHINCS by its leanVM crate",
+      "author": "tcoratger",
+      "prNumber": null,
+      "patch": "@@ -289,7 +289,7 @@ def leansphincs_verifier(input) -> bool:\n     return leansphincs_verify(key, msg, signature)\n ```\n \n-A leanSPHINCS public key `pk` is its 16-byte `PK.seed` followed by its 16-byte `PK.root`, the root of its top tree. leanSPHINCS is the stateless hash-based signature scheme over Keccak-256 specified by the Cryptography/Sphincs module of the ethereum/EthLib repository at commit f0e41b61ed6349f7ae35e8a4528c7da847bf27a8, which also fixes both encodings. `leansphincs_verify(pk, msg, signature)` is that module's `verify`: it returns whether `signature` is a valid signature of the 32-byte `msg` under the public key `pk`.\n+A leanSPHINCS public key `pk` is its 16-byte `PK.seed` followed by its 16-byte `PK.root`, the root of its top tree. leanSPHINCS is the stateless hash-based signature scheme over Keccak-256 specified by the `lean_sphincs` crate, `crates/lean_sphincs`, of the leanEthereum/leanVM repository at commit f26be5b12a353776deca4bd44c5834c9bc773691, which also fixes both encodings. `leansphincs_verify(pk, msg, signature)` is that crate's `verify`: it returns whether `signature` is a valid signature of the 32-byte `msg` under the public key `pk`.\n \n Other EIPs can add protocol verifiers. Each defines a fresh claim-only address, its gas, and its verification, which stays pure and can execute a contract in the pure context. Such an EIP can also add a dependency that the block's aggregate proof must cover.\n "
+    },
+    {
       "sha": "d44d2fd4d748a6b5620529e377349d865e9fc7f0",
       "date": "2026-12-07T18:00:13Z",
       "message": "Update EIP-8141: reserve nonce_keys in the payload (#12852)",
