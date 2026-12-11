@@ -2,6 +2,13 @@
   "eipId": 8141,
   "commits": [
     {
+      "sha": "2a8d5a46622e01fe04eb602965c33fdd1cc6d57f",
+      "date": "2026-12-11T19:07:09Z",
+      "message": "Update EIP-8141: follow the leanSPHINCS of ethereum/lean-sphincs",
+      "author": "nerolation",
+      "prNumber": null
+    },
+    {
       "sha": "4ac9c0fd0002975c199cfdecc49f9c025d036bd6",
       "date": "2026-12-10T18:07:20Z",
       "message": "Update EIP-8141: price all frame bytes and blob hashes at the floor",
