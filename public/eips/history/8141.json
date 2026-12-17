@@ -2,6 +2,13 @@
   "eipId": 8141,
   "commits": [
     {
+      "sha": "17e50434e1fa956e166e6904da52d7d704b8ed87",
+      "date": "2026-12-17T05:11:05Z",
+      "message": "Update EIP-8141: Extend the canonical signing hash to 40 bytes",
+      "author": "soispoke",
+      "prNumber": null
+    },
+    {
       "sha": "2a8d5a46622e01fe04eb602965c33fdd1cc6d57f",
       "date": "2026-12-11T19:07:09Z",
       "message": "Update EIP-8141: follow the leanSPHINCS of ethereum/lean-sphincs",
