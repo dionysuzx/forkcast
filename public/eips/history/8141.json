@@ -2,6 +2,13 @@
   "eipId": 8141,
   "commits": [
     {
+      "sha": "cb3cde07849e7e8066789c44a5cffac3e66cad48",
+      "date": "2026-12-19T17:57:10Z",
+      "message": "Update EIP-8141: price the default transaction like other types (#12919)",
+      "author": "nerolation",
+      "prNumber": 12919
+    },
+    {
       "sha": "d2bd6d427490825147734314238257fd69b8e35e",
       "date": "2026-12-18T14:23:46Z",
       "message": "Update EIP-8141: exclude calldata cost from MAX_VERIFY_GAS",
