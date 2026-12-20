@@ -2,6 +2,13 @@
   "eipId": 8141,
   "commits": [
     {
+      "sha": "c1f411a6865502735085d31db56703b33103ff21",
+      "date": "2026-12-19T21:53:09Z",
+      "message": "Update EIP-8141: transaction hash without proofs",
+      "author": "soispoke",
+      "prNumber": null
+    },
+    {
       "sha": "cb3cde07849e7e8066789c44a5cffac3e66cad48",
       "date": "2026-12-19T17:57:10Z",
       "message": "Update EIP-8141: price the default transaction like other types (#12919)",
