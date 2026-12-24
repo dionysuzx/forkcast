@@ -7,7 +7,7 @@
   "type": "Standards Track",
   "category": "Core",
   "createdDate": "2026-12-18",
-  "discussionLink": "https://ethereum-magicians.org/t/eip-draft-post-quantum-validator-key-rotation/30932",
+  "discussionLink": "https://ethereum-magicians.org/t/eip-8581-post-quantum-validator-key-rotation/30932",
   "requires": [
     7685,
     8483,
